@@ -45,22 +45,26 @@
 
   - Lists the local branches.
 
-- `git branch <branch-name> [<revision>]`
+- `git branch <branch> [<revision>]`
 
   - Creates a new local branch from the HEAD branch.
 
   - If **\<revision\>** is specified, creates a new branch from the specified revision of the HEAD branch.
 
-- `git switch <branch-name>`
+- `git switch <local-branch>`
 
   - Switches to the specified local branch.
 
-- `git branch -m [<branch-name>] <new-branch-name>`
+- `git branch -m [<local-branch>] <new-branch-name>`
 
   - Renames the HEAD local branch to **\<new-branch-name\>**.
 
-  - If **\<branch-name\>** is defined, renames the local branch specified by **\<branch-name\>** to **\<new-branch-name\>**.
+  - If **\<local-branch\>** is defined, renames the local branch specified by **\<local-branch\>** to **\<new-branch-name\>**.
 
-- `git push -u origin <branch-name>`
+- `git push -u origin <local-branch>`
 
-  - Publishes the HEAD branch to the remote repository under the given **\<branch-name\>**.
+  - Publishes the HEAD branch to the remote repository under the given **\<local-branch\>** name.
+
+- `git branch --track <local-branch> <remote-branch>`
+
+  - Creates local branch **\<local-branch\>** based on **\<remote-branch\>** and is set up to track **\<remote-branch\>**.
