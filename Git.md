@@ -67,4 +67,8 @@
 
 - `git branch --track <local-branch> <remote-branch>`
 
-  - Creates local branch **\<local-branch\>** based on **\<remote-branch\>** and is set up to track **\<remote-branch\>**.
+  - Creates local branch **\<local-branch\>** based on **\<remote-branch\>** that is set up to track **\<remote-branch\>**.
+
+- `git checkout --track <remote-branch>`
+
+  - Creates local branch with the branch name inherited from the **\<remote-branch\>** and based on **\<remote-branch\>** that is set up to track **\<remote-branch\>**.
