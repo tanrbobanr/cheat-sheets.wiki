@@ -33,9 +33,11 @@
 
   - Gets the current status.
 
-- `git config (--system / --global / --local) -e`
+- `git config (--system / --global / --local) [-e]`
+  
+  - Lists the current config options.
 
-  - Opens the file containing config options within the default editor.
+  - If **-e** is included, opens the file containing config options within the default editor.
 
 
 ## Branches
