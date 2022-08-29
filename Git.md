@@ -1,4 +1,4 @@
-*Commands are specified according to [RFC 5234](https://www.rfc-editor.org/rfc/rfc5234)*
+*Command syntax is specified according to [RFC 5234](https://www.rfc-editor.org/rfc/rfc5234)*
 
 ## Settings
 - `git config --global user.name "<username>"`
