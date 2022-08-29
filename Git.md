@@ -1,5 +1,21 @@
 *Commands are specified according to [RFC 5234](https://www.rfc-editor.org/rfc/rfc5234)*
 
+## Settings
+- `git config --global user.name "<username>"`
+  - Sets the name that will identify the user in the version history.
+- `git config --global user.email <email>`
+  - Sets the email that will identify the user in the version history.
+- `git config --global core.editor "<path> --wait"`
+  - Sets the default editor to the given **\<path\>** (which should be in the system's PATH).
+- `git config --global core.autocrlf (true / input)`
+  - Defines how line endings are to be interpreted. Should be **true** for Windows, and **input** for Linux and macOS.
+- `git config --global color.ui auto`
+  - Sets the line coloring to auto, which makes the terminal easier to read.
+
+## Staging
+- `git add 1*<filename>`
+  - Stages one or more files.
+
 ## Other
 - `git status` -> Gets the current status.
 
