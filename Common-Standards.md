@@ -1,4 +1,4 @@
-## ABNF (augmented Backus-Naur form)
+## Augmented BNF for Syntax Specifications: ABNF
 ABNF is the most common formal syntax used when creating definitions and technical specifications. The rules for this syntax are defined in RFC 5234 \[[RFC5234](https://www.rfc-editor.org/rfc/rfc5234)\]. Case-sensitive string literal support is added through RFC 7405 \[[RFC7405](https://www.rfc-editor.org/rfc/rfc7405)\]. It is recommended to include the below at the top of any specification that uses this syntax:
 ```
 Specifications are defined using the ABNF (augmented Backus-Naur form) as described in RFC 5234 [RFC2234] and RFC 7405 [RFC7405] and uses elements from the core rules (appendix B of RFC 5234).
