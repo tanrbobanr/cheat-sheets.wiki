@@ -7,3 +7,6 @@ or this if using a format that allows for hyperlinks (such as `.md`):
 ```
 Specifications are defined using the ABNF (augmented Backus-Naur form) as described in RFC 5234 \[[RFC5234](https://www.rfc-editor.org/rfc/rfc5234)\] and RFC 7405 \[[RFC7405](https://www.rfc-editor.org/rfc/rfc7405)\] and uses elements from the core rules (appendix B of [RFC 5234](https://www.rfc-editor.org/rfc/rfc5234)).
 ```
+
+## Exhaustive List of Top-Level Domains
+[The official exhaustive list of top-level domains](https://www.iana.org/domains/root/db).
