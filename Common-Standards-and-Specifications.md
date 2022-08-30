@@ -10,3 +10,6 @@ Specifications are defined using the ABNF (augmented Backus-Naur form) as descri
 
 ## Exhaustive List of Top-Level Domains
 [The official exhaustive list of top-level domains](https://www.iana.org/domains/root/db).
+
+## Exhaustive List of URI Schemes / Protocols
+[The official exhaustive list of URI schemes / protocols](https://www.iana.org/assignments/uri-schemes/uri-schemes.xhtml).
