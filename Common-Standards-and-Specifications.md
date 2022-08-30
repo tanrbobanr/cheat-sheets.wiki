@@ -29,6 +29,6 @@ The "mailto" URI scheme is defined by RFC 6068 \[[RFC6068](https://www.rfc-edito
 **RFC**
 The "tel" URI scheme is defined by RFC 5341 \[[RFC5341](https://www.rfc-editor.org/rfc/rfc5341)\] which updates RFC 3966 \[[RFC3966](https://www.rfc-editor.org/rfc/rfc3966)\].
 
-## Timestamp Specification
+## Timestamp Specifications
 **RFC**
 Defined by RFC 3339 \[[RFC3339](https://www.rfc-editor.org/rfc/rfc3339)\].
