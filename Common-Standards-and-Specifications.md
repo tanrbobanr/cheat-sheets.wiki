@@ -50,6 +50,6 @@ The "tel" URI scheme is defined by RFC 5341 \[[RFC5341](https://www.rfc-editor.o
 ## Timestamp Specifications
 **RFC & ISO**
 
-Defined by RFC 3339 \[[RFC3339](https://www.rfc-editor.org/rfc/rfc3339)\]. The international standard is defined by ISO 8601 \[[ISO8601-1:2019](https://www.iso.org/standard/70907.html) & [ISO8601-2:2019](https://www.iso.org/standard/70908.html)\].
+Often defined by RFC 3339 \[[RFC3339](https://www.rfc-editor.org/rfc/rfc3339)\]. The international standard is defined by ISO 8601 \[[ISO8601-1:2019](https://www.iso.org/standard/70907.html) & [ISO8601-2:2019](https://www.iso.org/standard/70908.html)\].
 
 
