@@ -27,6 +27,9 @@ Specifications are defined using the ABNF (augmented Backus-Naur form) as descri
 - `git add 1*<filename>`
   - Stages one or more files.
 
+- `git add --all`
+  - Stages all new or modified files.
+
 
 ### Other
 - `git status`
