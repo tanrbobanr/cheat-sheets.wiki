@@ -77,6 +77,6 @@
 
   - Deletes **\<remote-branch\>** from the remote repository.
 
-- `git branch [-d / -D] <local-branch>
+- `git branch [-d / -D] <local-branch>`
 
   - Deletes the specified local branch.
