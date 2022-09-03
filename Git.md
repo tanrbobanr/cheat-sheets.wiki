@@ -31,6 +31,27 @@ Specifications are defined using the ABNF (augmented Backus-Naur form) as descri
   - Stages all new or modified files.
 
 
+### Committing
+- `git commit -m "<message>"`
+  - Commits the currently staged items with the given message.
+
+- `git commit -am "<message>"`
+  - Commits all new or modified files with the given message without the need for staging.
+
+
+### Pulling from a remote
+- `git fetch`
+  - Fetches changes from the remote and adds them to your local repository, but doesn't integrate them into your local branch (unlike `git pull`).
+
+- `git pull`
+  - So long as your local branch is set up to track a remote branch, this will pull any commits from the remote branch and merge them into the local branch. This is essentially the same as running `git fetch` followed by `git merge`.
+
+
+### Push to a remote
+- `git push`
+  - So long as your local branch is set up to track a remote branch, this will push any local commits to the remote branch.
+
+
 ### Other
 - `git status`
   - Gets the current status.
@@ -96,3 +117,11 @@ Specifications are defined using the ABNF (augmented Backus-Naur form) as descri
 
 - `git rebase <branch>`
   - Similar to merge, but doesn't create a distinct merge commit (histories are concatenated).
+
+
+### Compare branches
+- `git log <branch-1>..<branch-2>`
+  - Shows which commits are in **\<branch-2\>** and not in **\<branch-1\>**.
+  
+- `git log <branch-1>...<branch-2>`
+  - Shows which commits are in **\<branch-2\>** and not in **\<branch-1\>**, as well as those which are int **\<branch-1\>** and not in **\<branch-2\>**.
