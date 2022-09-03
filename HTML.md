@@ -88,7 +88,7 @@ yn            = *DIGIT
 
 
 
-# `a [`[anchor](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a)`]`
+# `a` \[[anchor](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a)\]
 Generally used to make a passage of text link to something.
 ```html
 <a></a>
@@ -149,7 +149,7 @@ Generally used to make a passage of text link to something.
 
 
 
-# `abbr [`[abbreviation](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/abbr)`]`
+# `abbr` \[[abbreviation](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/abbr)\]
 Used to encapsulate an abbreviation. Title should be used for the expanded version or
 definition of the abbreviation ONLY if including the deffinition within the content of
 the page is not possible.
@@ -160,7 +160,7 @@ the page is not possible.
 
 
 
-# `address [`[address](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/address)`]`
+# `address` \[[address](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/address)\]
 
 Indicates that the enclosed HTML provides contact information for a person or people, or for an organization.
 ```html
@@ -169,7 +169,7 @@ Indicates that the enclosed HTML provides contact information for a person or pe
 
 
 
-# `area [`[area](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/area)`]`
+# `area` \[[area](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/area)\]
 Defines an area inside an image map that has predefined clickable areas. An image map allows geometric areas on an image to be associated with hypertext link. This element is used only within a `<map>` element.
 ```html
 <area>
